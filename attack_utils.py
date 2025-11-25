@@ -40,10 +40,13 @@ class FastGradientSignMethod:
         loss.backward()
 
         ## apply one step of sign gradient ascent to the input
+        delta=self.eps*delta.grad.sign()
+
+        return delta
 
         ## To do 12
-        raise NotImplementedError 
-        return perturbation
+        #raise NotImplementedError 
+        #return perturbation
 
 class ProjectedGradientDescent:
     """

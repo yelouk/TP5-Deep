@@ -18,7 +18,8 @@ def main(args):
     print('Evaluating...')
 
     args.path = os.path.join('experiments', args.path)
-    print(f'Experiments will be saved in {args.path}')
+    #print(f'Experiments will be saved in {args.path}')
+    print("Experiments will be saved in " + str(args.path))
 
     # Load the data CIFAR10 (eval only)
     test_dataset = CIFAR10(root='./data', train=False, download=True, transform=transforms.ToTensor())
