@@ -1,2 +1,12 @@
 Clean:
 	 Loss: 0.7528, Accuracy: 74.50
+Attack: fgsm 	 FGSM_5.00e-02
+	 Loss: 9.4588, Accuracy: 0.86
+Attack: fgsm 	 FGSM_5.00e-02
+	 Loss: 9.4588, Accuracy: 0.86
+Attack: fgsm 	 FGSM_1.00e-01
+	 Loss: 11.0892, Accuracy: 0.38
+Attack: fgsm 	 FGSM_1.00e-02
+	 Loss: 2.9573, Accuracy: 29.70
+Attack: fgsm 	 FGSM_1.00e-03
+	 Loss: 0.9619, Accuracy: 69.63
